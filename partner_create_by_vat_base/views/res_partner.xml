@@ -11,7 +11,7 @@
 			<field name="arch" type="xml">
 				<!-- Own tab so ΔΟΥ/Επάγγελμα/ΚΑΔ don't push the main form apart -->
 				<xpath expr="//page[@name='contact_addresses']" position="after">
-                    <page name="tax_info" string="Στοιχεία Φορολογίας" invisible="not vat">
+                    <page name="tax_info" string="Στοιχεία Φορολογίας" attrs="{'invisible': [('vat','=',False)]}">
                         <group name="tax_info_outer">
                             <group name="tax_info_inner">
                                 <field name="diakritikos" string="Διακριτικός Τίτλος"/>

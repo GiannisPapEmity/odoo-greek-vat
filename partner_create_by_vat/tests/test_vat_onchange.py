@@ -2,7 +2,7 @@
 from unittest.mock import patch
 
 from odoo.exceptions import UserError
-from odoo.tests import Form, TransactionCase, tagged
+from odoo.tests.common import Form, TransactionCase, tagged
 
 FAKE = {
     'vat_validated': True,
@@ -27,11 +27,11 @@ class TestVatOnchange(TransactionCase):
 
     def test_new_partner_is_filled_from_the_afm(self):
         with patch(GET, side_effect=lambda *a, **k: dict(FAKE)) as get:
-            with Form(self.env['res.partner']) as f:
-                f.vat = '123456783'
-                self.assertEqual(f.name, FAKE['name'])
-                self.assertEqual(f.city, 'ΚΑΒΑΛΑ')
-            partner = f.record
+            f = Form(self.env['res.partner'])
+            f.vat = '123456783'
+            self.assertEqual(f.name, FAKE['name'])
+            self.assertEqual(f.city, 'ΚΑΒΑΛΑ')
+            partner = f.save()
         get.assert_called_once()
         self.assertEqual(partner.name, FAKE['name'])
         self.assertTrue(partner.vat_validated)

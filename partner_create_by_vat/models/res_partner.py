@@ -269,7 +269,8 @@ class res_partner(models.Model):
 
     def get_vies_data_from_vat(self):
         self.ensure_one()
-        self.check_access('write')
+        self.check_access_rights('write')
+        self.check_access_rule('write')
         if self.vat:
             res = self._get_vies_data( )
             self._apply_vies_data(res)

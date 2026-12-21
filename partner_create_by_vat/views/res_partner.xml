@@ -10,8 +10,8 @@
 			<field name="inherit_id" ref="base.view_partner_form"/>
 			<field name="arch" type="xml">
 				<xpath expr="//field[@name='vat']" position="after">
-					<label for="vat_validated" invisible="not vat"/>
-					<div name="vat_validated_div" class="o_row" invisible="not vat">
+					<label for="vat_validated" attrs="{'invisible': [('vat','=',False)]}"/>
+					<div name="vat_validated_div" class="o_row" attrs="{'invisible': [('vat','=',False)]}">
 						<field name="vat_validated" readonly="1" force_save="1"/>
 						<button name="get_vies_data_from_vat" string=" Στοιχεία από ΑΑΔΕ" type="object" icon="fa-refresh" class="btn-secondary"/>
 					</div>
