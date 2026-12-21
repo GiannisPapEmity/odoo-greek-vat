@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+	<data>
+
+
+		<!-- Custom field on res.partner - V3 Fix for Labels -->
+		<record id="view_partner_create_by_vat_base_v3" model="ir.ui.view">
+			<field name="name">res.partner.create.by.vat.base.v3</field>
+			<field name="model">res.partner</field>
+			<field name="inherit_id" ref="base.view_partner_form"/>
+			<field name="arch" type="xml">
+				<!-- Own tab so ΔΟΥ/Επάγγελμα/ΚΑΔ don't push the main form apart -->
+				<xpath expr="//page[@name='contact_addresses']" position="after">
+                    <page name="tax_info" string="Στοιχεία Φορολογίας" invisible="not vat">
+                        <group name="tax_info_outer">
+                            <group name="tax_info_inner">
+                                <field name="diakritikos" string="Διακριτικός Τίτλος"/>
+                                <field name="doy_id" string="ΔΟΥ"/>
+                                <field name="epaggelma_id" string="Επάγγελμα"/>
+                            </group>
+                        </group>
+                    </page>
+				</xpath>
+			</field>
+		</record>
+
+
+
+	</data>
+</odoo>

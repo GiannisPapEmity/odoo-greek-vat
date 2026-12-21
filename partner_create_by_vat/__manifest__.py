@@ -1,0 +1,17 @@
+# Created by Emity
+{'name': 'Greek VAT Lookup',
+ 'summary': 'Look up a Greek business by VAT number in Contacts.',
+ 'version': '19.0.1.0.5',
+ 'category': 'Contacts',
+ 'website': 'https://emity.gr',
+ 'author': 'Emity',
+ 'license': 'AGPL-3',
+ 'application': False,
+ 'installable': True,
+ 'depends': ['base', 'base_vat', 'partner_create_by_vat_base'],
+ 'data': ['security/ir.model.access.csv', 'views/res_partner.xml'],
+ 'images': ['static/description/banner.png'],
+ 'auto_install': False,
+ 'maintainer': 'Emity',
+ 'support': 'info@emity.gr',
+ 'external_dependencies': {'python': ['requests']}}

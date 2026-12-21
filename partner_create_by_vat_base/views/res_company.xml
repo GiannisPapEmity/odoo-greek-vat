@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+	<data>
+
+
+		<!-- Custom field on res.company -->
+		<record id="view_gsis_logins_fields" model="ir.ui.view">
+			<field name="name">view.gsis.logins.fields</field>
+			<field name="model">res.company</field>
+			<field name="inherit_id" ref="base.view_company_form"/>
+			<field name="arch" type="xml">
+
+				<xpath expr="//field[@name='company_registry']" position="after">
+					<field name="diakritikos"/>
+					<field name="english_name"/>
+					<field name="doy_id"/>
+					<field name="epaggelma_id"/>
+				</xpath>
+
+				<xpath expr="//page[last()]" position="after">
+					<page string="GSIS ΑΑΔΕ" name="gsis" groups="base.group_system">
+						<group>
+							<group>
+								<field name="gsis_username"/>
+								<field name="gsis_password" password="True"/>
+								<field name="gsis_vat"/>
+							</group>
+						</group>
+					</page>
+				</xpath>
+
+			</field>
+		</record>
+
+
+
+
+	</data>
+</odoo>

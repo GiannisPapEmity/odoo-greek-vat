@@ -1,0 +1,5 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_doy,doy,model_doy,base.group_user,1,0,1,0
+access_epaggelma,epaggelma,model_epaggelma,base.group_user,1,0,1,0
+access_doy_manager,doy.manager,model_doy,base.group_system,1,1,1,1
+access_epaggelma_manager,epaggelma.manager,model_epaggelma,base.group_system,1,1,1,1

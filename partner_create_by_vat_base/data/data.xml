@@ -1,0 +1,475 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+   <data>
+
+  <record model="doy" id="doy1">
+        <field name="name"> ΑΛΕΞΑΝΔΡΟΥΠΟΛΗΣ
+ </field>
+    </record>
+    <record model="doy" id="doy2">
+        <field name="name"> Α ΑΘΗΝΩΝ
+ </field>
+    </record>
+    <record model="doy" id="doy3">
+        <field name="name"> Α ΘΕΣΣΑΛΟΝΙΚΗΣ
+ </field>
+    </record>
+    <record model="doy" id="doy4">
+        <field name="name"> Α ΛΑΡΙΣΑΣ
+ </field>
+    </record>
+    <record model="doy" id="doy5">
+        <field name="name"> Α ΠΑΤΡΩΝ
+ </field>
+    </record>
+    <record model="doy" id="doy6">
+        <field name="name"> Α ΠΕΙΡΑΙΑ
+ </field>
+    </record>
+    <record model="doy" id="doy7">
+        <field name="name"> Α ΠΕΡΙΣΤΕΡΙΟΥ
+ </field>
+    </record>
+    <record model="doy" id="doy8">
+        <field name="name"> ΑΓ.ΑΝΑΡΓΥΡΩΝ
+ </field>
+    </record>
+    <record model="doy" id="doy9">
+        <field name="name"> ΑΓΙΟΥ ΔΗΜΗΤΡΙΟΥ
+ </field>
+    </record>
+    <record model="doy" id="doy10">
+        <field name="name"> ΑΓΙΟΥ ΝΙΚΟΛΑΟΥ
+ </field>
+    </record>
+    <record model="doy" id="doy11">
+        <field name="name"> ΑΓΡΙΝΙΟΥ
+ </field>
+    </record>
+    <record model="doy" id="doy12">
+        <field name="name"> ΑΙΓΑΛΕΩ
+ </field>
+    </record>
+    <record model="doy" id="doy13">
+        <field name="name"> ΑΙΓΙΟΥ
+ </field>
+    </record>
+    <record model="doy" id="doy14">
+        <field name="name"> ΑΜΑΛΙΑΔΑΣ
+ </field>
+    </record>
+    <record model="doy" id="doy15">
+        <field name="name"> ΑΜΑΡΟΥΣΙΟΥ
+ </field>
+    </record>
+    <record model="doy" id="doy16">
+        <field name="name"> ΑΜΠΕΛΟΚΗΠΩΝ ΘΕΣΣΑΛΟΝΙΚΗΣ
+ </field>
+    </record>
+    <record model="doy" id="doy17">
+        <field name="name"> ΑΜΦΙΣΣΑΣ
+ </field>
+    </record>
+    <record model="doy" id="doy18">
+        <field name="name"> ΑΡΓΟΣΤΟΛΙΟΥ
+ </field>
+    </record>
+    <record model="doy" id="doy19">
+        <field name="name"> ΑΡΓΟΥΣ
+ </field>
+    </record>
+    <record model="doy" id="doy20">
+        <field name="name"> ΑΡΤΑΣ
+ </field>
+    </record>
+    <record model="doy" id="doy21">
+        <field name="name"> ΑΧΑΡΝΩΝ
+ </field>
+    </record>
+    <record model="doy" id="doy22">
+        <field name="name"> Β ΛΑΡΙΣΑΣ
+ </field>
+    </record>
+    <record model="doy" id="doy23">
+        <field name="name"> Β ΠΕΡΙΣΤΕΡΙΟΥ
+ </field>
+    </record>
+    <record model="doy" id="doy24">
+        <field name="name"> ΒΕΡΟΙΑΣ
+ </field>
+    </record>
+    <record model="doy" id="doy25">
+        <field name="name"> ΒΟΛΟΥ
+ </field>
+    </record>
+    <record model="doy" id="doy26">
+        <field name="name"> ΒΥΡΩΝΟΣ
+ </field>
+    </record>
+    <record model="doy" id="doy27">
+        <field name="name"> Γ ΠΑΤΡΩΝ
+ </field>
+    </record>
+    <record model="doy" id="doy28">
+        <field name="name"> Γ ΠΕΙΡΑΙΑ
+ </field>
+    </record>
+    <record model="doy" id="doy29">
+        <field name="name"> ΓΑΛΑΤΣΙΟΥ
+ </field>
+    </record>
+    <record model="doy" id="doy30">
+        <field name="name"> ΓΙΑΝΝΙΤΣΩΝ
+ </field>
+    </record>
+    <record model="doy" id="doy31">
+        <field name="name"> ΓΛΥΦΑΔΑΣ
+ </field>
+    </record>
+    <record model="doy" id="doy32">
+        <field name="name"> ΓΡΕΒΕΝΩΝ
+ </field>
+    </record>
+    <record model="doy" id="doy33">
+        <field name="name"> Δ ΑΘΗΝΩΝ
+ </field>
+    </record>
+    <record model="doy" id="doy34">
+        <field name="name"> Δ ΘΕΣΣΑΛΟΝΙΚΗΣ
+ </field>
+    </record>
+    <record model="doy" id="doy35">
+        <field name="name"> Δ ΠΕΙΡΑΙΑ
+ </field>
+    </record>
+    <record model="doy" id="doy36">
+        <field name="name"> ΔΡΑΜΑΣ
+ </field>
+    </record>
+    <record model="doy" id="doy37">
+        <field name="name"> Ε ΘΕΣΣΑΛΟΝΙΚΗΣ
+ </field>
+    </record>
+    <record model="doy" id="doy38">
+        <field name="name"> Ε ΠΕΙΡΑΙΑ
+ </field>
+    </record>
+    <record model="doy" id="doy39">
+        <field name="name"> ΕΔΕΣΣΑΣ
+ </field>
+    </record>
+    <record model="doy" id="doy40">
+        <field name="name"> ΕΛΕΥΣΙΝΑΣ
+ </field>
+    </record>
+    <record model="doy" id="doy41">
+        <field name="name"> Ζ ΘΕΣΣΑΛΟΝΙΚΗΣ
+ </field>
+    </record>
+    <record model="doy" id="doy42">
+        <field name="name"> ΖΑΚΥΝΘΟΥ
+ </field>
+    </record>
+    <record model="doy" id="doy43">
+        <field name="name"> Η ΘΕΣΣΑΛΟΝΙΚΗΣ
+ </field>
+    </record>
+    <record model="doy" id="doy44">
+        <field name="name"> ΗΓΟΥΜΕΝΙΤΣΑΣ
+ </field>
+    </record>
+    <record model="doy" id="doy45">
+        <field name="name"> ΗΛΙΟΥΠΟΛΗΣ
+ </field>
+    </record>
+    <record model="doy" id="doy46">
+        <field name="name"> ΗΡΑΚΛΕΙΟΥ
+ </field>
+    </record>
+    <record model="doy" id="doy47">
+        <field name="name"> ΘΗΒΑΣ
+ </field>
+    </record>
+    <record model="doy" id="doy48">
+        <field name="name"> ΘΗΡΑΣ
+ </field>
+    </record>
+    <record model="doy" id="doy49">
+        <field name="name"> ΙΒ ΑΘΗΝΩΝ
+ </field>
+    </record>
+    <record model="doy" id="doy50">
+        <field name="name"> ΙΓ ΑΘΗΝΩΝ
+ </field>
+    </record>
+    <record model="doy" id="doy51">
+        <field name="name"> ΙΔ ΑΘΗΝΩΝ
+ </field>
+    </record>
+    <record model="doy" id="doy52">
+        <field name="name"> ΙΖ ΑΘΗΝΩΝ
+ </field>
+    </record>
+    <record model="doy" id="doy53">
+        <field name="name"> ΙΩΑΝΝΙΝΩΝ
+ </field>
+    </record>
+    <record model="doy" id="doy54">
+        <field name="name"> ΙΩΝΙΑΣ ΘΕΣ/ΝΙΚΗΣ
+ </field>
+    </record>
+    <record model="doy" id="doy55">
+        <field name="name"> ΚΑΒΑΛΑΣ
+ </field>
+    </record>
+    <record model="doy" id="doy56">
+        <field name="name"> ΚΑΛΑΜΑΡΙΑΣ
+ </field>
+    </record>
+    <record model="doy" id="doy57">
+        <field name="name"> ΚΑΛΑΜΑΤΑΣ
+ </field>
+    </record>
+    <record model="doy" id="doy58">
+        <field name="name"> ΚΑΛΛΙΘΕΑΣ
+ </field>
+    </record>
+    <record model="doy" id="doy59">
+        <field name="name"> ΚΑΡΔΙΤΣΑΣ
+ </field>
+    </record>
+    <record model="doy" id="doy60">
+        <field name="name"> ΚΑΡΠΕΝΗΣΙΟΥ
+ </field>
+    </record>
+    <record model="doy" id="doy61">
+        <field name="name"> ΚΑΣΤΟΡΙΑΣ
+ </field>
+    </record>
+    <record model="doy" id="doy62">
+        <field name="name"> ΚΑΤΕΡΙΝΗΣ
+ </field>
+    </record>
+    <record model="doy" id="doy63">
+        <field name="name"> ΚΑΤΟΙΚΩΝ ΕΞΩΤΕΡΙΚΟΥ
+ </field>
+    </record>
+    <record model="doy" id="doy64">
+        <field name="name"> ΚΕΡΚΥΡΑΣ
+ </field>
+    </record>
+    <record model="doy" id="doy65">
+        <field name="name"> ΚΗΦΙΣΙΑΣ
+ </field>
+    </record>
+    <record model="doy" id="doy66">
+        <field name="name"> ΚΙΛΚΙΣ
+ </field>
+    </record>
+    <record model="doy" id="doy67">
+        <field name="name"> ΚΟΖΑΝΗΣ
+ </field>
+    </record>
+    <record model="doy" id="doy68">
+        <field name="name"> ΚΟΜΟΤΗΝΗΣ
+ </field>
+    </record>
+    <record model="doy" id="doy69">
+        <field name="name"> ΚΟΡΙΝΘΟΥ
+ </field>
+    </record>
+    <record model="doy" id="doy70">
+        <field name="name"> ΚΟΡΩΠΙΟΥ
+ </field>
+    </record>
+    <record model="doy" id="doy71">
+        <field name="name"> ΚΥΜΗΣ
+ </field>
+    </record>
+    <record model="doy" id="doy72">
+        <field name="name"> ΚΩ
+ </field>
+    </record>
+    <record model="doy" id="doy73">
+        <field name="name"> ΛΑΓΚΑΔΑ
+ </field>
+    </record>
+    <record model="doy" id="doy74">
+        <field name="name"> ΛΑΜΙΑΣ
+ </field>
+    </record>
+    <record model="doy" id="doy75">
+        <field name="name"> ΛΕΥΚΑΔΑΣ
+ </field>
+    </record>
+    <record model="doy" id="doy76">
+        <field name="name"> ΛΙΒΑΔΕΙΑΣ
+ </field>
+    </record>
+    <record model="doy" id="doy77">
+        <field name="name"> ΜΕΣΟΛΟΓΓΙΟΥ
+ </field>
+    </record>
+    <record model="doy" id="doy78">
+        <field name="name"> ΜΟΣΧΑΤΟΥ
+ </field>
+    </record>
+    <record model="doy" id="doy79">
+        <field name="name"> ΜΥΚΟΝΟΥ
+ </field>
+    </record>
+    <record model="doy" id="doy80">
+        <field name="name"> ΜΥΤΙΛΗΝΗΣ
+ </field>
+    </record>
+    <record model="doy" id="doy81">
+        <field name="name"> Ν.ΗΡΑΚΛΕΙΟΥ
+ </field>
+    </record>
+    <record model="doy" id="doy82">
+        <field name="name"> Ν.ΙΩΝΙΑΣ
+ </field>
+    </record>
+    <record model="doy" id="doy83">
+        <field name="name"> Ν.ΙΩΝΙΑΣ ΒΟΛΟΥ
+ </field>
+    </record>
+    <record model="doy" id="doy84">
+        <field name="name"> Ν.ΣΜΥΡΝΗΣ
+ </field>
+    </record>
+    <record model="doy" id="doy85">
+        <field name="name"> ΝΑΞΟΥ
+ </field>
+    </record>
+    <record model="doy" id="doy86">
+        <field name="name"> ΝΑΥΠΛΙΟΥ
+ </field>
+    </record>
+    <record model="doy" id="doy87">
+        <field name="name"> ΝΕΩΝ ΜΟΥΔΑΝΙΩΝ
+ </field>
+    </record>
+    <record model="doy" id="doy88">
+        <field name="name"> ΝΙΚΑΙΑΣ
+ </field>
+    </record>
+    <record model="doy" id="doy89">
+        <field name="name"> ΞΑΝΘΗΣ
+ </field>
+    </record>
+    <record model="doy" id="doy90">
+        <field name="name"> ΟΡΕΣΤΙΑΔΑΣ
+ </field>
+    </record>
+    <record model="doy" id="doy91">
+        <field name="name"> ΠΑΛΛΗΝΗΣ
+ </field>
+    </record>
+    <record model="doy" id="doy92">
+        <field name="name"> ΠΑΡΟΥ
+ </field>
+    </record>
+    <record model="doy" id="doy93">
+        <field name="name"> ΠΛΟΙΩΝ ΠΕΙΡΑΙΑ
+ </field>
+    </record>
+    <record model="doy" id="doy94">
+        <field name="name"> ΠΟΛΥΓΥΡΟΥ
+ </field>
+    </record>
+    <record model="doy" id="doy95">
+        <field name="name"> ΠΡΕΒΕΖΑΣ
+ </field>
+    </record>
+    <record model="doy" id="doy96">
+        <field name="name"> ΠΤΟΛΕΜΑΙΔΑΣ
+ </field>
+    </record>
+    <record model="doy" id="doy97">
+        <field name="name"> ΠΥΡΓΟΥ
+ </field>
+    </record>
+    <record model="doy" id="doy98">
+        <field name="name"> ΡΕΘΥΜΝΟΥ
+ </field>
+    </record>
+    <record model="doy" id="doy99">
+        <field name="name"> ΡΟΔΟΥ
+ </field>
+    </record>
+    <record model="doy" id="doy100">
+        <field name="name"> ΣΑΜΟΥ
+ </field>
+    </record>
+    <record model="doy" id="doy101">
+        <field name="name"> ΣΕΡΡΩΝ
+ </field>
+    </record>
+    <record model="doy" id="doy102">
+        <field name="name"> ΣΠΑΡΤΗΣ
+ </field>
+    </record>
+    <record model="doy" id="doy103">
+        <field name="name"> ΣΤ  ΑΘΗΝΩΝ
+ </field>
+    </record>
+    <record model="doy" id="doy104">
+        <field name="name"> ΣΤ ΘΕΣΣΑΛΟΝΙΚΗΣ
+ </field>
+    </record>
+    <record model="doy" id="doy105">
+        <field name="name"> ΣΥΡΟΥ
+ </field>
+    </record>
+    <record model="doy" id="doy106">
+        <field name="name"> ΤΡΙΚΑΛΩΝ
+ </field>
+    </record>
+    <record model="doy" id="doy107">
+        <field name="name"> ΤΡΙΠΟΛΗΣ
+ </field>
+    </record>
+    <record model="doy" id="doy108">
+        <field name="name"> Φ.Α.Ε. ΘΕΣ/ΝΙΚΗΣ
+ </field>
+    </record>
+    <record model="doy" id="doy109">
+        <field name="name"> Φ.Α.Ε. ΠΕΙΡΑΙΑ
+ </field>
+    </record>
+    <record model="doy" id="doy110">
+        <field name="name"> ΦΑΕΕ ΑΘΗΝΩΝ
+ </field>
+    </record>
+    <record model="doy" id="doy111">
+        <field name="name"> ΦΛΩΡΙΝΑΣ
+ </field>
+    </record>
+    <record model="doy" id="doy112">
+        <field name="name"> ΧΑΛΑΝΔΡΙΟΥ
+ </field>
+    </record>
+    <record model="doy" id="doy113">
+        <field name="name"> ΧΑΛΚΙΔΑΣ
+ </field>
+    </record>
+    <record model="doy" id="doy114">
+        <field name="name"> ΧΑΝΙΩΝ
+ </field>
+    </record>
+    <record model="doy" id="doy115">
+        <field name="name"> ΧΙΟΥ
+ </field>
+    </record>
+    <record model="doy" id="doy116">
+        <field name="name"> ΧΟΛΑΡΓΟΥ
+ </field>
+    </record>
+    <record model="doy" id="doy117">
+        <field name="name"> ΨΥΧΙΚΟΥ
+  </field>
+    </record>
+
+   </data>
+</odoo>
