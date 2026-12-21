@@ -4,7 +4,7 @@
 
 Store Greek tax office, trade name and profession on contacts and companies.
 
-**Created by [Emity](https://emity.gr/)** · Odoo 19 · AGPL-3
+**Created by [Emity](https://emity.gr/)** · Odoo 17 · AGPL-3
 
 ## Installation
 
