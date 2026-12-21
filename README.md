@@ -1,6 +1,6 @@
 # Greek VAT for Odoo 16
 
-**Created by [Emity](https://emity.gr/)** · Odoo Community 16.0 · Greece
+**Greek edition by [Emity](https://emity.gr/)** · Odoo Community 16.0 · Greece
 
 Install Greek VAT Lookup to fill contact details from the Greek business registry. Odoo installs the contact fields dependency automatically. For manual data entry alone, install only Greek VAT Contact Fields.
 
@@ -24,3 +24,5 @@ Send the Odoo version, module version and reproduction steps to info@emity.gr. D
 Each module has its own LICENSE and COPYRIGHT files. Emity maintains this distribution.
 
 Earlier AGPL contributions retain their original attribution. This integration is for Greek VAT numbers. Registry requests require a valid company configuration.
+
+[Original VAT project credits](https://apps.odoo.com/apps/modules/8.0/partner_create_by_vat) · Forest and Biomass Services Romania and the Odoo Community Association (OCA).

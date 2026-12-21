@@ -4,7 +4,7 @@
 
 Look up a Greek business by VAT number in Contacts.
 
-**Created by [Emity](https://emity.gr/)** · Odoo 16 · AGPL-3
+**Greek edition by [Emity](https://emity.gr/)** · Odoo 16 · AGPL-3
 
 ## Installation
 
@@ -22,4 +22,6 @@ Uses the Greek AADE/GSIS registry service. A lookup sends the requested VAT numb
 
 info@emity.gr · [License](LICENSE) · [Copyright](COPYRIGHT)
 
-Created and maintained by Emity. Copyright 2026 Emity for its contributions. Includes earlier work credited to Forest and Biomass Services Romania (2015). Original notices retained.
+Greek edition created and maintained by Emity. Copyright 2026 Emity for its contributions. Includes earlier work credited to Forest and Biomass Services Romania (2015). Original notices retained.
+
+Original project credits include Forest and Biomass Services Romania and the Odoo Community Association (OCA). Emity maintains this Greek edition.
