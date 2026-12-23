@@ -1,7 +1,7 @@
 # Created by Emity
 {'name': 'Greek VAT Lookup',
  'summary': 'Look up a Greek business by VAT number in Contacts.',
- 'version': '16.0.1.0.6',
+ 'version': '16.0.1.0.7',
  'category': 'Contacts',
  'website': 'https://emity.gr',
  'author': 'Emity',
