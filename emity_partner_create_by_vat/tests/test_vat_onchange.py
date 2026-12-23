@@ -12,7 +12,7 @@ FAKE = {
     'zip': '65302',
     'kad_rows': [{'code': '62200000', 'name': 'ΣΥΜΒΟΥΛΟΙ Η/Υ', 'kind': 'main'}],
 }
-GET = 'odoo.addons.partner_create_by_vat.models.res_partner.res_partner._get_vies_data'
+GET = 'odoo.addons.emity_partner_create_by_vat.models.res_partner.res_partner._get_vies_data'
 
 
 @tagged('post_install', '-at_install')
