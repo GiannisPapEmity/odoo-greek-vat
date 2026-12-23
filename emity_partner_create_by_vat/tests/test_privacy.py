@@ -17,7 +17,7 @@ class TestRegistryPrivacy(TransactionCase):
         xml = partner._gsis_data('123456783')
         ElementTree.fromstring(xml)
         self.assertIn('a&amp;b&lt;c', xml)
-        with patch('odoo.addons.partner_create_by_vat.models.res_partner.requests.post') as post:
+        with patch('odoo.addons.emity_partner_create_by_vat.models.res_partner.requests.post') as post:
             with self.assertRaises(UserError):
                 partner._get_vies_data('bad')
             post.assert_not_called()

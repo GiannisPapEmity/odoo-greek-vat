@@ -8,7 +8,7 @@ Look up a Greek business by VAT number in Contacts.
 
 ## Installation
 
-Add the parent folder to the Odoo addons path. Restart Odoo, update the Apps list and search for partner_create_by_vat. Remove the Apps filter to see technical modules. Install with base, base_vat, partner_create_by_vat_base available.
+Add the parent folder to the Odoo addons path. Restart Odoo, update the Apps list and search for emity_partner_create_by_vat. Remove the Apps filter to see technical modules. Install with base, base_vat, partner_create_by_vat_base available.
 
 ## Workflow
 
