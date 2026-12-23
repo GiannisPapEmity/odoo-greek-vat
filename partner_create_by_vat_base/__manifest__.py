@@ -1,7 +1,7 @@
 # Created by Emity
 {'name': 'Greek VAT Contact Fields',
  'summary': 'Store Greek tax office, trade name and profession on contacts and companies.',
- 'version': '16.0.1.0.3',
+ 'version': '16.0.1.0.4',
  'category': 'Contacts',
  'website': 'https://emity.gr',
  'author': 'Emity',
